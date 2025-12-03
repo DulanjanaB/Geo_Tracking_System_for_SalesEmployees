@@ -1,0 +1,71 @@
+# General
+.DS_Store
+.idea/
+*.log
+*.tmp
+*.temp
+
+# Backend (Laravel)
+backend/vendor/
+backend/node_modules/
+backend/.env
+backend/.env.backup
+backend/.phpunit.result.cache
+backend/Homestead.json
+backend/Homestead.yaml
+backend/npm-debug.log
+backend/yarn-error.log
+backend/storage/*.key
+backend/storage/logs/
+backend/storage/framework/cache/
+backend/storage/framework/sessions/
+backend/storage/framework/testing/
+backend/storage/framework/views/
+backend/bootstrap/cache/*.php
+backend/.phpstorm.meta.php
+backend/_ide_helper.php
+
+# Mobile App (Flutter)
+mobile-app/.dart_tool/
+mobile-app/.flutter-plugins
+mobile-app/.flutter-plugins-dependencies
+mobile-app/.packages
+mobile-app/.pub-cache/
+mobile-app/.pub/
+mobile-app/build/
+mobile-app/.idea/
+mobile-app/*.iml
+mobile-app/android/.gradle
+mobile-app/android/captures/
+mobile-app/android/local.properties
+mobile-app/android/app/google-services.json
+mobile-app/android/key.properties
+mobile-app/android/app/*.jks
+mobile-app/ios/Flutter/.last_build_id
+mobile-app/ios/Flutter/flutter_export_environment.sh
+mobile-app/ios/.symlinks/
+mobile-app/ios/Pods/
+mobile-app/ios/Podfile.lock
+mobile-app/ios/Runner/GoogleService-Info.plist
+mobile-app/.metadata
+
+# Web Portal (React)
+web-portal/node_modules/
+web-portal/build/
+web-portal/dist/
+web-portal/.env.local
+web-portal/.env.production
+web-portal/npm-debug.log
+web-portal/yarn-error.log
+
+# Database
+*.sql.backup
+dump.sql
+
+# IDE
+.vscode/
+*.code-workspace
+
+# OS
+Thumbs.db
+Desktop.ini
